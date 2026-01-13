@@ -1,0 +1,8 @@
+requests
+psutil
+PyJWT
+protobuf
+pytz
+aiohttp
+cfonts
+urllib3
